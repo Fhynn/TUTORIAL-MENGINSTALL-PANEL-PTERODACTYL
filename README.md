@@ -1,14 +1,6 @@
-# TUTORIAL-MENGINSTALL-PANEL-PTERODACTYL
-Tutorial ini sangat mudah dipahami
+# Pterodactyl Panel and Wings on Ubuntu 24.04
 
-
-
-# 🦅 Panduan Instalasi Pterodactyl Panel
-### Panduan Lengkap Setup Ubuntu 24.04 LTS
-
-> **Tutorial lengkap setup Pterodactyl Panel + Wings Daemon di VPS Ubuntu 24.04 untuk menjalankan aplikasi Node.js (contoh: Bot WhatsApp)**
-> 
-> **Dijelaskan step by step agar mudah dipahami & langsung jalan** ✅
+Panduan instalasi Pterodactyl Panel dan Wings untuk menjalankan aplikasi Node.js di VPS Ubuntu 24.04 LTS. Contoh dalam panduan ini menggunakan bot WhatsApp.
 
 ---
 
